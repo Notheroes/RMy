@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>InnovateX — Лидер IT-решений</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: #fff; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(0,0,0,0.4); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; }
+    .logo { font-weight: 900; font-size: 28px; letter-spacing: 2px; color: #00ffd5; }
+    nav a { color: #a0e9f5; text-decoration: none; margin-left: 30px; font-weight: 600; transition: color 0.3s ease; }
+    nav a:hover { color: #00ffd5; }
+    section { padding: 80px 20px; max-width: 900px; margin: auto; text-align: center; }
+    h1 { font-size: 4rem; margin-bottom: 20px; animation: glow 2s ease-in-out infinite alternate; }
+    @keyframes glow { from { text-shadow: 0 0 10px #00ffd5, 0 0 20px #00ffd5; } to { text-shadow: 0 0 30px #00ffd5, 0 0 60px #00ffd5; } }
+    p { font-size: 1.2rem; color: #cceeff; margin-bottom: 20px; }
+    ul { list-style: none; padding: 0; }
+    ul li { background: rgba(255,255,255,0.05); margin: 10px 0; padding: 15px; border-radius: 8px; }
+    .btn-primary { background: #00ffd5; color: #003333; padding: 15px 40px; font-size: 1.2rem; border: none; border-radius: 40px; cursor: pointer; font-weight: 700; box-shadow: 0 5px 15px rgba(0,255,213,0.7); transition: background 0.3s ease, transform 0.2s ease; }
+    .btn-primary:hover { background: #00e6c3; transform: scale(1.05); }
+    footer { padding: 20px 50px; background: rgba(0,0,0,0.4); text-align: center; color: #55c2c0; font-size: 0.9rem; }
+    @media (max-width: 768px) { h1 { font-size: 2.5rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">InnovateX</div>
+    <nav>
+      <a href="#about">О компании</a>
+      <a href="#services">Услуги</a>
+      <a href="#team">Команда</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h1>Создаем будущее IT</h1>
+    <p>InnovateX — лидер в разработке инновационных решений и цифровой трансформации бизнеса по всему миру.</p>
+    <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'});">Связаться с нами</button>
+  </section>
+
+  <section id="about">
+    <h2>О компании</h2>
+    <p>Компания InnovateX — это команда экспертов, создающих передовые IT-решения для бизнеса и государственных структур. Мы специализируемся на разработке ПО, автоматизации процессов, внедрении искусственного интеллекта и цифровых экосистем.</p>
+  </section>
+
+  <section id="services">
+    <h2>Наши услуги</h2>
+    <ul>
+      <li>Разработка веб-сайтов и мобильных приложений</li>
+      <li>Внедрение искусственного интеллекта и машинного обучения</li>
+      <li>IT-консалтинг и сопровождение</li>
+      <li>Кибербезопасность и защита данных</li>
+      <li>Облачные решения и интеграция</li>
+    </ul>
+  </section>
+
+  <section id="team">
+    <h2>Наша команда</h2>
+    <p><strong>Ты</strong> — основатель и ведущий разработчик компании InnovateX.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакты</h2>
+    <p>📨 Telegram: <a href="https://t.me/@Doctor2249" style="color:#00ffd5;">@Doctor2249</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 InnovateX. Все права защищены.
+  </footer>
+</body>
+</html>
